@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oliveiraemartins.adv.br/sitemap.xml
